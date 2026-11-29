@@ -47,9 +47,9 @@ function FruitList() {
 
   return (
     <ul>
-      {fruits.map((fruit, key) => {
-        return <li key={key}> {fruit} </li>
-      } 
+      {fruits.map((fruit, key) => (
+         <li key={key}> {fruit} </li>
+       )
       )}
     </ul>
   );
